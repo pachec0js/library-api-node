@@ -1,0 +1,6 @@
+node_modules/
+.env
+.DS_Store
+Thumbs.db
+# Se quiser ignorar as imagens de teste, descomente a linha abaixo:
+# uploads/*

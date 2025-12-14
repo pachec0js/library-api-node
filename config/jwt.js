@@ -1,0 +1,3 @@
+export const JWT_SECRET = '24161e843b0fffb37dd98422f26220d0ec5db7850ff8bddee0210d9375f15c15f0f8e5613876d63afd2ec3f58482813736589162cb4b88a2110c049860c96a46'
+
+//substituir pelo token ferado pelo arquivo generateSecret.js
